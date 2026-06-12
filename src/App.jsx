@@ -1,4 +1,4 @@
-import React from 'react';
+ggimport React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import NavBar from './components/NavBar';
 import Profile from './pages/Profile';
